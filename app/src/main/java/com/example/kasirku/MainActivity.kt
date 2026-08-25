@@ -10,10 +10,6 @@ import androidx.compose.ui.Modifier
 import com.example.kasirku.presentation.navigation.AppNavigation
 import com.example.kasirku.presentation.theme.KasirkuTheme
 
-/**
- * MainActivity for KASIRKU - Restaurant & Café POS.
- * Serves as single activity host for Jetpack Compose navigation.
- */
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

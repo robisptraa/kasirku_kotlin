@@ -27,7 +27,6 @@ import com.example.kasirku.presentation.viewmodel.PosViewModel
 fun AppNavigation(
     navController: NavHostController = rememberNavController()
 ) {
-    // Shared ViewModels for navigation graph
     val loginViewModel: LoginViewModel = viewModel()
     val dashboardViewModel: DashboardViewModel = viewModel()
     val menuViewModel: MenuViewModel = viewModel()
@@ -39,7 +38,6 @@ fun AppNavigation(
         navController = navController,
         startDestination = Screen.Splash.route
     ) {
-        // Splash Screen
         composable(Screen.Splash.route) {
             SplashScreen(
                 onSplashFinished = {
@@ -50,7 +48,6 @@ fun AppNavigation(
             )
         }
 
-        // Login Screen
         composable(Screen.Login.route) {
             LoginScreen(
                 viewModel = loginViewModel,
@@ -62,7 +59,6 @@ fun AppNavigation(
             )
         }
 
-        // Dashboard Screen
         composable(Screen.Dashboard.route) {
             DashboardScreen(
                 viewModel = dashboardViewModel,
@@ -78,7 +74,6 @@ fun AppNavigation(
             )
         }
 
-        // Product Menu Screen
         composable(Screen.Menu.route) {
             ProductListScreen(
                 viewModel = menuViewModel,
@@ -90,7 +85,6 @@ fun AppNavigation(
             )
         }
 
-        // POS Transaction Screen
         composable(Screen.Pos.route) {
             PosScreen(
                 viewModel = posViewModel,

@@ -1,4 +1,4 @@
-# KASIRKU — Restaurant & Café POS ☕🍔
+# KASIRKU — Restaurant & Café POS OBETSDEV
 
 Aplikasi kasir (Point of Sale) modern, clean, dan 100% offline untuk restaurant & café yang dibangun menggunakan **Kotlin**, **Jetpack Compose**, **Material 3**, **MVVM**, **Clean Architecture**, dan **Repository Pattern**. 
 
@@ -6,7 +6,7 @@ Aplikasi ini dibuat khusus untuk memenuhi kebutuhan **Ujian Remidi Semester Gena
 
 ---
 
-## 🚀 Fitur Utama & Modul
+## Fitur Utama & Modul
 
 1. **Splash Screen**: Animasi intro logo, nama aplikasi, subtitle, dan indikator loading otomatis tanpa internet.
 2. **Login Screen**: Otentikasi kasir dengan akun demo, toggle show/hide password, dan penanganan pesan error.
@@ -21,7 +21,7 @@ Aplikasi ini dibuat khusus untuk memenuhi kebutuhan **Ujian Remidi Semester Gena
 
 ---
 
-## 🔑 Akun Demo (Demo Credentials)
+## Akun Demo (Demo Credentials)Dummy
 
 Gunakan kredensial berikut untuk masuk ke dalam aplikasi:
 
@@ -30,7 +30,7 @@ Gunakan kredensial berikut untuk masuk ke dalam aplikasi:
 
 ---
 
-## 🛠️ Teknologi & Arsitektur
+## Teknologi & Arsitektur
 
 * **Bahasa**: Kotlin 1.9
 * **UI Framework**: Jetpack Compose + Material Design 3 (Material 3)
@@ -42,7 +42,7 @@ Gunakan kredensial berikut untuk masuk ke dalam aplikasi:
 
 ---
 
-## 📐 Penerapan Konsep Pemrograman Berorientasi Objek (OOP)
+## Penerapan Konsep Pemrograman Berorientasi Objek (OOP)
 
 Aplikasi ini memperlihatkan penggunaan konsep OOP dan Kotlin Fundamentals:
 
@@ -64,7 +64,7 @@ Aplikasi ini memperlihatkan penggunaan konsep OOP dan Kotlin Fundamentals:
 
 ---
 
-## 📁 Struktur Direktori Project
+## Struktur Direktori Project
 
 ```text
 com.example.kasirku
@@ -136,7 +136,7 @@ com.example.kasirku
 
 ---
 
-## ⚡ Cara Menjalankan Project
+## Cara Running Project
 
 1. Buka **Android Studio**.
 2. Pilih **Open an Existing Project** dan atur direktori ke:
